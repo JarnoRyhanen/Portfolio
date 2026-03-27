@@ -1,12 +1,11 @@
+import Hero from './sections/Hero';
 
 const App = () => {
-  return (
-    <main>
-        <div>
-            <h1>Welcome to my portfolio</h1>
-        </div>
-    </main>
-  )
-}
+	return (
+		<>
+			<Hero />
+		</>
+	);
+};
 
 export default App;
