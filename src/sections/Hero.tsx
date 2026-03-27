@@ -1,8 +1,27 @@
 import { words } from '../../constants/index.js';
+import AnimatedCounter from '../components/AnimatedCounter.js';
 import Button from '../components/Button.js';
 import HeroExperience from '../components/heroModels/HeroExperience.js';
+import { useGSAP } from '@gsap/react';
+import gsap from 'gsap';
 
 const Hero = () => {
+	useGSAP(() => {
+		gsap.fromTo(
+			'.hero-text h1',
+			{
+				y: 50,
+				opacity: 0,
+			},
+			{
+				y: 0,
+				opacity: 1,
+				stagger: 0.5,
+				duration: 1,
+				ease: 'power2.inOut',
+			},
+		);
+	});
 	return (
 		<section id='hero' className='relative overflow-hidden'>
 			<div className='absolute top-0 left-0 z-10'>
@@ -18,10 +37,7 @@ const Hero = () => {
 								<span className='slide'>
 									<span className='wrapper'>
 										{words.map((word) => (
-											<span
-												key={word.text}
-												className='flex items-center md:gap-3 gap-1 pb-2'
-											>
+											<span className='flex items-center md:gap-3 gap-1 pb-2'>
 												<img
 													src={word.imgPath}
 													alt={word.text}
@@ -53,6 +69,8 @@ const Hero = () => {
 					</div>
 				</figure>
 			</div>
+
+			<AnimatedCounter />
 		</section>
 	);
 };
