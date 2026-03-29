@@ -74,18 +74,18 @@ const logoIconsList = [
 const abilities = [
 	{
 		imgPath: '/images/seo.png',
-		title: 'Quality Focus',
-		desc: 'Delivering high-quality results while maintaining attention to every detail.',
+		title: 'Hard Worker',
+		desc: 'Achieving excellent grades at Haaga-Helia University of Applied Sciences.',
 	},
 	{
 		imgPath: '/images/chat.png',
-		title: 'Reliable Communication',
-		desc: 'Keeping you updated at every step to ensure transparency and clarity.',
+		title: 'Quick Learner',
+		desc: 'Rapidly acquiring new technologies and best practices to grow as a developer.',
 	},
 	{
 		imgPath: '/images/time.png',
-		title: 'On-Time Delivery',
-		desc: 'Making sure projects are completed on schedule, with quality & attention to detail.',
+		title: 'Detail-Oriented',
+		desc: 'Writing quality code with attention to detail and a focus on solving problems effectively.',
 	},
 ];
 
