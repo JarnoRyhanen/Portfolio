@@ -1,73 +1,86 @@
-# React + TypeScript + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern personal portfolio website built with React, TypeScript, and Vite. The project combines responsive UI sections, 3D models rendered with React Three Fiber, scroll-driven animations with GSAP, and a working contact form using EmailJS.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio highlights education, technical skills, featured work, and contact information in an interactive single-page experience.
 
-## React Compiler
+Core focus areas:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Smooth visual storytelling with timeline and section animations
+- 3D-driven hero and technology showcase components
+- Clean component/section architecture for maintainability
+- Fast local development and production builds with Vite
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Animated hero section with dynamic text and 3D scene
+- Experience timeline with animated cards and achievement highlights
+- Tech stack section with interactive 3D technology icons
+- Project/showcase and feature sections for presenting work
+- Contact form integrated with EmailJS
+- Responsive layout for desktop and mobile
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Frontend:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- React 19
+- TypeScript
+- Vite
+
+Styling and animation:
+
+- Tailwind CSS v4
+- GSAP + @gsap/react
+
+3D and rendering:
+
+- three
+- @react-three/fiber
+- @react-three/drei
+- @react-three/postprocessing
+
+Services:
+
+- EmailJS Browser SDK (@emailjs/browser)
+
+Quality tools:
+
+- ESLint
+- Prettier
+
+## Project Structure
+
+```text
+.
+|- constants/                # Static data for navigation, cards, tech stack, etc.
+|- public/
+|  |- images/                # Images, logos, textures, UI assets
+|  |- models/                # 3D model files
+|- src/
+|  |- components/            # Reusable UI and 3D components
+|  |- sections/              # Page sections (Hero, Experience, Contact, etc.)
+|  |- App.tsx                # Main page composition
+|  |- index.css              # Global styles
+|  |- main.tsx               # App bootstrap
+|- index.html
+|- package.json
+|- vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Customization
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Most content is centralized in `constants/index.js`, including:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Navigation links
+- Experience cards
+- Tech stack entries
+- Feature/testimonial data
+
+Update these values to personalize the portfolio without changing component logic.
+
+## License
+
+This project is currently unlicensed. Add a `LICENSE` file if you want to define reuse terms.
