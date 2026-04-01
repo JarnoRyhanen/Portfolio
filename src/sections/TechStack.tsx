@@ -26,8 +26,8 @@ const TechStack = () => {
 		<div id='skills' className='flex-center section-padding'>
 			<div className='w-full h-full md:px-10 px-5'>
 				<TitleHeader
-					title='My Preferred Tect Stack'
-					sub='The Skill I Can Bring to the Table'
+					title='My Preferred Tech Stack'
+					sub='The Skills I Can Bring to the Table'
 				/>
 				<div className='tech-grid'>
 					{techStackIcons.map((icon) => (

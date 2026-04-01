@@ -11,10 +11,10 @@ const navLinks = [
 		name: 'Skills',
 		link: '#skills',
 	},
-	{
+	/* {
 		name: 'Testimonials',
 		link: '#testimonials',
-	},
+	}, */
 ];
 
 const words = [
@@ -78,7 +78,7 @@ const abilities = [
 		desc: 'Achieving excellent grades at Haaga-Helia University of Applied Sciences.',
 	},
 	{
-		imgPath: '/images/chat.png',
+		imgPath: '/images/smart.png',
 		title: 'Quick Learner',
 		desc: 'Rapidly acquiring new technologies and best practices to grow as a developer.',
 	},
@@ -148,41 +148,47 @@ const techStackIcons = [
 const expCards = [
 	{
 		review:
-			'Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.',
-		imgPath: '/images/exp1.png',
-		logoPath: '/images/logo1.png',
-		title: 'Frontend Developer',
-		date: 'January 2023 - Present',
+			'Since January 2024, I have been pursuing a degree in Business Information Technology at Haaga-Helia University of Applied Sciences, specializing in Software Development. With a strong foundation in Java, JavaScript, and TypeScript, I focus on Full Stack web development using modern stacks like MERN and PERN. I am particularly passionate about leveraging Next.js to build efficient, user-centric applications. On track to graduate in 2027.',
+		imgPath: '/images/hh.png',
+		logoPath: '/images/logos/hh-logo.png',
+		title: 'Bachelor of Business Information Technology',
+		date: 'January 2024 - Ongoing',
+		transcript:
+			'https://opintopolku.fi/koski/opinnot/2d40687778c946d88d922c30aebff5e0',
 		responsibilities: [
-			'Developed and maintained user-facing features for the Hostinger website.',
-			'Collaborated closely with UI/UX designers to ensure seamless user experiences.',
-			'Optimized web applications for maximum speed and scalability.',
+			'My academic record reflects a high level of discipline and excellence, demonstrated by a 4.72 GPA that highlights my consistent work ethic and commitment to delivering top results.',
+			'I have successfully completed comprehensive coursework across the entire development lifecycle, gaining hands-on experience in Frontend, Backend, DevOps, and Software Testing.',
+			'I pride myself on my ability to rapidly master new technologies and integrate seamlessly into agile environments, ensuring high-quality contributions at every stage of production',
 		],
 	},
 	{
 		review:
-			"Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-		imgPath: '/images/exp2.png',
-		logoPath: '/images/logo2.png',
-		title: 'Full Stack Developer',
-		date: 'June 2020 - December 2023',
+			'Entered Business College Helsinki in 2018 to study software development, to which I had developed an interest in back in middle school. After 3 years of hard work, I graduated with flying colors coupled with a GPA of 4.6 / 5.',
+		imgPath: '/images/bch.png',
+		logoPath: '/images/logos/bch-logo.png',
+		title:
+			'Vocational Qualification in Information and Communications Technology',
+		date: '29.6.2018 - 26.3.2021',
+		transcript:
+			'https://opintopolku.fi/koski/opinnot/c71b9ef9e6204b4889bfbc9a2e70d2fa',
 		responsibilities: [
-			"Led the development of Docker's web applications, focusing on scalability.",
-			'Worked with backend engineers to integrate APIs seamlessly with the frontend.',
-			'Contributed to open-source projects that were used with the Docker ecosystem.',
+			'My technical background bridges the gap between hardware and software, ranging from hands-on engineering with Arduino and embedded systems to building scalable, data-driven web applications',
+			'Through various project-based learning courses, I developed a versatile skill set that allows me to tackle complex architectural challenges and deliver high-performance solutions across the entire development stack.',
+			'During my final year, I completed an obligatory on-the-job-learning course at Choicely Oy, where I worked as an Android Developer surrounded by real professionals, and was praised for my skills.',
 		],
 	},
 	{
 		review:
-			'Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.',
-		imgPath: '/images/exp3.png',
-		logoPath: '/images/logo3.png',
-		title: 'React Native Developer',
-		date: 'March 2019 - May 2020',
+			'At the same time of attending Business College Helsinki, I was studying for a Double degree at Töölön Yhteiskoulun Aikuislukio, from where I even graduated with a 500 € stipend.',
+		imgPath: '/images/tyk.png',
+		logoPath: '/images/logos/tyk-logo.png',
+		title: 'General Upper Secondary School',
+		date: '27.8.2018 - 4.6.2021',
+		transcript:
+			'https://opintopolku.fi/koski/opinnot/1ded319b1e56468ca624157b1cd2480e',
 		responsibilities: [
-			"Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-			'Improved app performance and user experience through code optimization and testing.',
-			'Coordinated with the product team to implement features based on feedback.',
+			'Prior to my current studies, I also completed my General Upper Secondary education with excellent marks, demonstrating a long-standing commitment to academic discipline and a high capacity for learning',
+			'Beyond my technical training, I have a strong academic background from my time in General Upper Secondary school, where I graduated with excellent grades across the board.',
 		],
 	},
 ];
@@ -255,7 +261,7 @@ const socialImgs = [
 	},
 	{
 		name: 'github',
-		imgPath: '/images/linkedin.png',
+		imgPath: '/images/github-white-icon.webp',
 		url: 'https://github.com/JarnoRyhanen',
 	},
 ];

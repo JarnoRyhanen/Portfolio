@@ -57,10 +57,7 @@ const ExperienceSection = () => {
 			className='flex-center md:mt-40 mt-20 section-padding xl:px-0'
 		>
 			<div className='w-full h-full md:px-20 px-5'>
-				<TitleHeader
-					title='Professional Work Experience'
-					sub='💼 My Career Overview'
-				/>
+				<TitleHeader title='Experience Journey' sub='💼 My Career Overview' />
 				<div className='mt-32 relative'>
 					<div className='relative z-50 xl:space-y-32 space-y-10'>
 						{expCards.map((card, index) => (
@@ -87,9 +84,7 @@ const ExperienceSection = () => {
 												<p className='my-5 text-white-50'>
 													🗓️&nbsp;{card.date}
 												</p>
-												<p className='text-[#839CB5] italic'>
-													Responsibilities
-												</p>
+												<p className='text-[#839CB5] italic'>Highlights</p>
 												<ul className='list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50'>
 													{card.responsibilities.map(
 														(responsibility, index) => (
@@ -98,6 +93,18 @@ const ExperienceSection = () => {
 															</li>
 														),
 													)}
+
+													<li className='text-lg'>
+														Transcript of records:
+														<a
+															href={card.transcript}
+															target='_blanck'
+															className='underline'
+														>
+															{' '}
+															{card.transcript}
+														</a>
+													</li>
 												</ul>
 											</div>
 										</div>
