@@ -1,3 +1,5 @@
+const withBaseUrl = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 const navLinks = [
 	{
 		name: 'Work',
@@ -18,14 +20,14 @@ const navLinks = [
 ];
 
 const words = [
-	{ text: 'Ideas', imgPath: '/images/ideas.svg' },
-	{ text: 'Concepts', imgPath: '/images/concepts.svg' },
-	{ text: 'Designs', imgPath: '/images/designs.svg' },
-	{ text: 'Code', imgPath: '/images/code.svg' },
-	{ text: 'Ideas', imgPath: '/images/ideas.svg' },
-	{ text: 'Concepts', imgPath: '/images/concepts.svg' },
-	{ text: 'Designs', imgPath: '/images/designs.svg' },
-	{ text: 'Code', imgPath: '/images/code.svg' },
+	{ text: 'Ideas', imgPath: withBaseUrl('images/ideas.svg') },
+	{ text: 'Concepts', imgPath: withBaseUrl('images/concepts.svg') },
+	{ text: 'Designs', imgPath: withBaseUrl('images/designs.svg') },
+	{ text: 'Code', imgPath: withBaseUrl('images/code.svg') },
+	{ text: 'Ideas', imgPath: withBaseUrl('images/ideas.svg') },
+	{ text: 'Concepts', imgPath: withBaseUrl('images/concepts.svg') },
+	{ text: 'Designs', imgPath: withBaseUrl('images/designs.svg') },
+	{ text: 'Code', imgPath: withBaseUrl('images/code.svg') },
 ];
 
 const counterItems = [
@@ -37,53 +39,53 @@ const counterItems = [
 
 const logoIconsList = [
 	{
-		imgPath: '/images/logos/company-logo-1.png',
+		imgPath: withBaseUrl('images/logos/company-logo-1.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-2.png',
+		imgPath: withBaseUrl('images/logos/company-logo-2.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-3.png',
+		imgPath: withBaseUrl('images/logos/company-logo-3.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-4.png',
+		imgPath: withBaseUrl('images/logos/company-logo-4.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-5.png',
+		imgPath: withBaseUrl('images/logos/company-logo-5.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-6.png',
+		imgPath: withBaseUrl('images/logos/company-logo-6.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-7.png',
+		imgPath: withBaseUrl('images/logos/company-logo-7.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-8.png',
+		imgPath: withBaseUrl('images/logos/company-logo-8.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-9.png',
+		imgPath: withBaseUrl('images/logos/company-logo-9.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-10.png',
+		imgPath: withBaseUrl('images/logos/company-logo-10.png'),
 	},
 	{
-		imgPath: '/images/logos/company-logo-11.png',
+		imgPath: withBaseUrl('images/logos/company-logo-11.png'),
 	},
 ];
 
 const abilities = [
 	{
-		imgPath: '/images/seo.png',
+		imgPath: withBaseUrl('images/seo.png'),
 		title: 'Hard Worker',
 		desc: 'Achieving excellent grades at Haaga-Helia University of Applied Sciences.',
 	},
 	{
-		imgPath: '/images/smart.png',
+		imgPath: withBaseUrl('images/smart.png'),
 		title: 'Quick Learner',
 		desc: 'Rapidly acquiring new technologies and best practices to grow as a developer.',
 	},
 	{
-		imgPath: '/images/time.png',
+		imgPath: withBaseUrl('images/time.png'),
 		title: 'Detail-Oriented',
 		desc: 'Writing quality code with attention to detail and a focus on solving problems effectively.',
 	},
@@ -92,54 +94,54 @@ const abilities = [
 const techStackImgs = [
 	{
 		name: 'React Developer',
-		imgPath: '/images/logos/react.png',
+		imgPath: withBaseUrl('images/logos/react.png'),
 	},
 	{
 		name: 'Next.JS Developer',
-		imgPath: '/images/logos/nextjs.png',
+		imgPath: withBaseUrl('images/logos/nextjs.png'),
 	},
 	{
 		name: 'Backend Developer',
-		imgPath: '/images/logos/node.png',
+		imgPath: withBaseUrl('images/logos/node.png'),
 	},
-	/* 	{
+	/*  {
 		name: 'Interactive Developer',
-		imgPath: '/images/logos/three.png',
+		imgPath: withBaseUrl('images/logos/three.png'),
 	},
 	{
 		name: 'Project Manager',
-		imgPath: '/images/logos/git.svg',
+		imgPath: withBaseUrl('images/logos/git.svg'),
 	}, */
 ];
 
 const techStackIcons = [
 	{
 		name: 'React Developer',
-		modelPath: '/models/react_logo-transformed.glb',
+		modelPath: withBaseUrl('models/react_logo-transformed.glb'),
 		scale: 1,
 		rotation: [0, 0, 0],
 	},
 	{
 		name: 'Python Developer',
-		modelPath: '/models/python-transformed.glb',
+		modelPath: withBaseUrl('models/python-transformed.glb'),
 		scale: 0.8,
 		rotation: [0, 0, 0],
 	},
 	{
 		name: 'Backend Developer',
-		modelPath: '/models/node-transformed.glb',
+		modelPath: withBaseUrl('models/node-transformed.glb'),
 		scale: 5,
 		rotation: [0, -Math.PI / 2, 0],
 	},
 	{
 		name: 'Interactive Developer',
-		modelPath: '/models/three.js-transformed.glb',
+		modelPath: withBaseUrl('models/three.js-transformed.glb'),
 		scale: 0.05,
 		rotation: [0, 0, 0],
 	},
 	{
 		name: 'Project Manager',
-		modelPath: '/models/git-svg-transformed.glb',
+		modelPath: withBaseUrl('models/git-svg-transformed.glb'),
 		scale: 0.05,
 		rotation: [0, -Math.PI / 4, 0],
 	},
@@ -149,8 +151,8 @@ const expCards = [
 	{
 		review:
 			'Since January 2024, I have been pursuing a degree in Business Information Technology at Haaga-Helia University of Applied Sciences, specializing in Software Development. With a strong foundation in Java, JavaScript, and TypeScript, I focus on Full Stack web development using modern stacks like MERN and PERN. I am particularly passionate about leveraging Next.js to build efficient, user-centric applications. On track to graduate in 2027.',
-		imgPath: '/images/hh.png',
-		logoPath: '/images/logos/hh-logo.png',
+		imgPath: withBaseUrl('images/hh.png'),
+		logoPath: withBaseUrl('images/logos/hh-logo.png'),
 		title: 'Bachelor of Business Information Technology',
 		date: 'January 2024 - Ongoing',
 		transcript:
@@ -164,8 +166,8 @@ const expCards = [
 	{
 		review:
 			'Entered Business College Helsinki in 2018 to study software development, to which I had developed an interest in back in middle school. After 3 years of hard work, I graduated with flying colors coupled with a GPA of 4.6 / 5.',
-		imgPath: '/images/bch.png',
-		logoPath: '/images/logos/bch-logo.png',
+		imgPath: withBaseUrl('images/bch.png'),
+		logoPath: withBaseUrl('images/logos/bch-logo.png'),
 		title:
 			'Vocational Qualification in Information and Communications Technology',
 		date: '29.6.2018 - 26.3.2021',
@@ -180,8 +182,8 @@ const expCards = [
 	{
 		review:
 			'At the same time of attending Business College Helsinki, I was studying for a Double degree at Töölön Yhteiskoulun Aikuislukio, from where I even graduated with a 500 € stipend.',
-		imgPath: '/images/tyk.png',
-		logoPath: '/images/logos/tyk-logo.png',
+		imgPath: withBaseUrl('images/tyk.png'),
+		logoPath: withBaseUrl('images/logos/tyk-logo.png'),
 		title: 'General Upper Secondary School',
 		date: '27.8.2018 - 4.6.2021',
 		transcript:
@@ -196,15 +198,15 @@ const expCards = [
 const expLogos = [
 	{
 		name: 'logo1',
-		imgPath: '/images/logo1.png',
+		imgPath: withBaseUrl('images/logo1.png'),
 	},
 	{
 		name: 'logo2',
-		imgPath: '/images/logo2.png',
+		imgPath: withBaseUrl('images/logo2.png'),
 	},
 	{
 		name: 'logo3',
-		imgPath: '/images/logo3.png',
+		imgPath: withBaseUrl('images/logo3.png'),
 	},
 ];
 
@@ -214,54 +216,54 @@ const testimonials = [
 		mentions: '@estherhoward',
 		review:
 			'I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.',
-		imgPath: '/images/client1.png',
+		imgPath: withBaseUrl('images/client1.png'),
 	},
 	{
 		name: 'Wade Warren',
 		mentions: '@wadewarren',
 		review:
 			'Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.',
-		imgPath: '/images/client3.png',
+		imgPath: withBaseUrl('images/client3.png'),
 	},
 	{
 		name: 'Guy Hawkins',
 		mentions: '@guyhawkins',
 		review:
 			"Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-		imgPath: '/images/client2.png',
+		imgPath: withBaseUrl('images/client2.png'),
 	},
 	{
 		name: 'Marvin McKinney',
 		mentions: '@marvinmckinney',
 		review:
 			'Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.',
-		imgPath: '/images/client5.png',
+		imgPath: withBaseUrl('images/client5.png'),
 	},
 	{
 		name: 'Floyd Miles',
 		mentions: '@floydmiles',
 		review:
 			'Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!',
-		imgPath: '/images/client4.png',
+		imgPath: withBaseUrl('images/client4.png'),
 	},
 	{
 		name: 'Albert Flores',
 		mentions: '@albertflores',
 		review:
 			'Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.',
-		imgPath: '/images/client6.png',
+		imgPath: withBaseUrl('images/client6.png'),
 	},
 ];
 
 const socialImgs = [
 	{
 		name: 'linkedin',
-		imgPath: '/images/linkedin.png',
+		imgPath: withBaseUrl('images/linkedin.png'),
 		url: 'https://www.linkedin.com/in/jarno-ryhänen-70766b209/',
 	},
 	{
 		name: 'github',
-		imgPath: '/images/github-white-icon.webp',
+		imgPath: withBaseUrl('images/github-white-icon.webp'),
 		url: 'https://github.com/JarnoRyhanen',
 	},
 ];

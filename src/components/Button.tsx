@@ -25,7 +25,10 @@ const Button = ({ /*  text,  */ className, id }: Props) => {
 				<div className='bg-circle' />
 				<p className='text'>See my work</p>
 				<div className='arrow-wrapper'>
-					<img src='/images/arrow-down.svg' alt='arrow' />
+					<img
+						src={`${import.meta.env.BASE_URL}images/arrow-down.svg`}
+						alt='arrow'
+					/>
 				</div>
 			</div>
 		</a>
