@@ -48,15 +48,18 @@ const TechStack = () => {
 						</div>
 					))} */}
 
-					{techStackImgs.map((icon) => (
-						<div className='card-border tech-card overflow-hidden group xl:rounded-full rounded-lg'>
+					{techStackImgs.map((techStackIcon, index) => (
+						<div
+							key={index}
+							className='card-border tech-card overflow-hidden group xl:rounded-full rounded-lg'
+						>
 							<div className='tech-card-animated-bg' />
 							<div className='tech-card-content'>
 								<div className='tech-icon-wrapper'>
-									<img src={icon.imgPath} />
+									<img src={techStackIcon.imgPath} alt={techStackIcon.name} />
 								</div>
 								<div className='padding-x w-full'>
-									<p>{icon.name}</p>
+									<p>{techStackIcon.name}</p>
 								</div>
 							</div>
 						</div>
