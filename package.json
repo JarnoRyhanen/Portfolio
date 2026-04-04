@@ -1,17 +1,14 @@
 {
 	"name": "portfolio",
-	"homepage": "https://JarnoRyhanen.github.io/Portfolio/",
 	"private": true,
 	"version": "0.0.0",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc -b && vite build",
-		"build:pages": "tsc -b && vite build --base=/Portfolio/",
+		"build:pages": "tsc -b && vite build",
 		"lint": "eslint .",
-		"preview": "vite preview",
-		"predeploy": "npm run build:pages",
-		"deploy": "gh-pages -d dist"
+		"preview": "vite preview"
 	},
 	"dependencies": {
 		"@emailjs/browser": "^4.4.1",
