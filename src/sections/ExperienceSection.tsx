@@ -88,20 +88,21 @@ const ExperienceSection = () => {
 												<ul className='list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50'>
 													{card.responsibilities.map(
 														(responsibility, index) => (
-															<li key={index} className='text-lg'>
+															<li
+																key={index}
+																className='text-lg wrap-break-word leading-relaxed'
+															>
 																{responsibility}
 															</li>
 														),
 													)}
-
-													<li className='text-lg'>
+													<li className='text-lg wrap-break-word leading-relaxed'>
 														Transcript of records:
 														<a
 															href={card.transcript}
-															target='_blanck'
-															className='underline'
+															target='_blank'
+															className='underline break-all ms-1 inline-block align-top'
 														>
-															{' '}
 															{card.transcript}
 														</a>
 													</li>
