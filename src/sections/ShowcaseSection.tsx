@@ -48,7 +48,11 @@ const ShowcaseSection = () => {
 				<div className='showcaselayout'>
 					<div className='first-project-wrapper' ref={project1Ref}>
 						<div className='image-wrapper'>
-							<img src='../../public/images/home.png' alt='Macroview' />
+							<img
+								src='../../public/images/macroview.png'
+								alt='Macroview'
+								className='object-contain'
+							/>
 						</div>
 						<div className='text-content'>
 							<h2>
