@@ -7,7 +7,7 @@ interface Props {
 	name: string;
 	modelPath: string;
 	scale: number;
-	rotation: number[];
+	rotation: [number, number, number];
 }
 
 const TechIcon = ({ model }: { model: Props }) => {

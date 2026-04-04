@@ -4,7 +4,7 @@ interface Props {
 	id: string;
 }
 
-const Button = ({ text, className, id }: Props) => {
+const Button = ({ /*  text,  */ className, id }: Props) => {
 	return (
 		<a
 			onClick={(e) => {

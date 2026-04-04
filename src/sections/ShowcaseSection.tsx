@@ -49,7 +49,7 @@ const ShowcaseSection = () => {
 					<div className='first-project-wrapper' ref={project1Ref}>
 						<div className='image-wrapper'>
 							<img
-								src='../../public/images/macroview.png'
+								src='/images/macroview.png'
 								alt='Macroview'
 								className='object-contain'
 							/>
@@ -68,19 +68,13 @@ const ShowcaseSection = () => {
 					<div className='project-list-wrapper overflow-hidden'>
 						<div className='project' ref={project2Ref}>
 							<div className='image-wrapper bg-[#ffefdb]'>
-								<img
-									src='../../public/images/project2.png'
-									alt='University Library'
-								/>
+								<img src='/images/project2.png' alt='University Library' />
 							</div>
 							<h2>Library Management Platform</h2>
 						</div>
 						<div className='project' ref={project3Ref}>
 							<div className='image-wrapper bg-[#ffe7eb]'>
-								<img
-									src='../../public/images/CulinaryNexus.png'
-									alt='YC Directory'
-								/>
+								<img src='/images/CulinaryNexus.png' alt='YC Directory' />
 							</div>
 							<h2>CulinaryNexus - A Recipe Sharing platform</h2>
 						</div>
