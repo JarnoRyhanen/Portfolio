@@ -1,6 +1,6 @@
 # Portfolio
 
-Modern personal portfolio website built with React, TypeScript, and Vite. The project combines responsive UI sections, 3D models rendered with React Three Fiber, scroll-driven animations with GSAP, and a working contact form using EmailJS.
+Modern personal portfolio website built with React, TypeScript, and Vite. The project combines responsive UI sections, 3D models rendered with React Three Fiber, scroll-driven animations with GSAP, and a working contact form using EmailJS..
 
 ## Overview
 
