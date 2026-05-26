@@ -84,3 +84,5 @@ Update these values to personalize the portfolio without changing component logi
 ## License
 
 This project is currently unlicensed. Add a `LICENSE` file if you want to define reuse terms.
+
+Test commit marker: 2026-05-26
