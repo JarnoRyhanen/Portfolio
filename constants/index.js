@@ -32,9 +32,9 @@ const words = [
 
 const counterItems = [
   { value: 2, suffix: "+", label: "Years of Experience" },
-  { value: 4.72, suffix: " / 5", label: "GPA" },
+  { value: 4.77, suffix: " / 5", label: "GPA" },
   { value: 5, suffix: "+", label: "Completed Projects" },
-  { value: 147, suffix: "", label: "Credits out of 210" },
+  { value: 172, suffix: "", label: "Credits out of 210" },
 ];
 
 const logoIconsList = [
@@ -104,14 +104,14 @@ const techStackImgs = [
     name: "Backend Developer",
     imgPath: withBaseUrl("images/logos/node.png"),
   },
-  /*  {
-		name: 'Interactive Developer',
-		imgPath: withBaseUrl('images/logos/three.png'),
-	},
-	{
-		name: 'Project Manager',
-		imgPath: withBaseUrl('images/logos/git.svg'),
-	}, */
+  {
+    name: "DevOps",
+    imgPath: withBaseUrl("images/logos/devops.png"),
+  },
+  {
+    name: "Testing",
+    imgPath: withBaseUrl("images/logos/playwright.webp"),
+  },
 ];
 
 const techStackIcons = [
