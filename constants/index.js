@@ -158,7 +158,7 @@ const expCards = [
     transcript:
       "https://opintopolku.fi/koski/opinnot/2d40687778c946d88d922c30aebff5e0",
     responsibilities: [
-      "My academic record reflects a high level of discipline and excellence, demonstrated by a 4.72 GPA that highlights my consistent work ethic and commitment to delivering top results.",
+      "My academic record reflects a high level of discipline and excellence, demonstrated by a 4.77 GPA that highlights my consistent work ethic and commitment to delivering top results.",
       "I have successfully completed comprehensive coursework across the entire development lifecycle, gaining hands-on experience in Frontend, Backend, DevOps, and Software Testing.",
       "I pride myself on my ability to rapidly master new technologies and integrate seamlessly into agile environments, ensuring high-quality contributions at every stage of production",
     ],
