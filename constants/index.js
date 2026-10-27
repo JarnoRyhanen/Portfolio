@@ -34,7 +34,7 @@ const counterItems = [
   { value: 2, suffix: "+", label: "Years of Experience" },
   { value: 4.77, suffix: " / 5", label: "GPA" },
   { value: 5, suffix: "+", label: "Completed Projects" },
-  { value: 172, suffix: "", label: "Credits out of 210" },
+  { value: 177, suffix: "", label: "Credits out of 210" },
 ];
 
 const logoIconsList = [
@@ -93,17 +93,17 @@ const abilities = [
 
 const techStackImgs = [
   {
-    name: "React Developer",
+    name: "React",
     imgPath: withBaseUrl("images/logos/react.png"),
   },
   {
-    name: "Next.JS Developer",
+    name: "Next.JS",
     imgPath: withBaseUrl("images/logos/nextjs.png"),
   },
-  {
+  /* {
     name: "Backend Developer",
     imgPath: withBaseUrl("images/logos/node.png"),
-  },
+  },*/
   {
     name: "DevOps",
     imgPath: withBaseUrl("images/logos/devops.png"),
