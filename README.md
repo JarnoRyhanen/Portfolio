@@ -1,6 +1,6 @@
 # Portfolio
 
-Modern personal portfolio website built with React, TypeScript, and Vite. The project combines responsive UI sections,
+My personal portfolio website built with React, TypeScript, and Vite. The project combines responsive UI sections,
 3D models rendered with React Three Fiber, scroll-driven animations with GSAP, and a working contact form using
 EmailJS.
 
@@ -82,7 +82,7 @@ Most content is centralized in `constants/index.js`, including:
 - Tech stack entries
 - Feature/testimonial data
 
-Update these values to personalize the portfolio without changing component logic.
+Testimonials currently disabled due to not having any.
 
 ## License
 
